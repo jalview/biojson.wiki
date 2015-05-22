@@ -1,0 +1,1 @@
+![Proposed base model](http://issues.jalview.org/secure/attachment/11255/jalview_json_model.png)
