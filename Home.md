@@ -9,4 +9,4 @@ The key benefits of BioJson will be its ability to represent any Sequence Alignm
 
 In the future API's will be created for transforming any Bioinformatics data format to a BioJson format. 
 
-Documentation for the first version is available here: http://www.jalview.org/builds/develop/examples/biojson-doc/ 
+Documentation for the first version is available here: http://www.jalview.org/builds/develop/examples/biojson-doc/ We welcome constructive criticisms and advices on how to make enhance this further. 
